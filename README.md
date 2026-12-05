@@ -23,7 +23,3 @@ flatpak install flathub net.bartkessels.getit
 ```
 flatpak run net.bartkessels.getit
 ```
-
----
-
-**Technologies**: GNOME, GTK, webkit2gtk-4, Vala
